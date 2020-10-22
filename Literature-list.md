@@ -8,20 +8,24 @@
 
  ## Concepts to understand 
 
- Peripheral nerves
+Peripheral nerves
 
- Nociceptors
+Nociceptors
 
- Cell membrane Excitability
+Cell membrane Excitability
  
- Action potential 
+Action potential 
 
- Voltage-gated ion channels
+Voltage-gated ion channels
  
- Subtypes of sodium channels
+Subtypes of sodium channels
  
- Perception threshold tracking experiments 
+Perception threshold tracking experiments 
 
- Oxaliplatin
+Oxaliplatin
  
 Bursting activity
+
+UP/DOWN method for estimating perception thresholds 
+
+Psi method for estimating perception thresholds 
