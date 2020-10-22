@@ -10,7 +10,7 @@ https://github.com/jennytigerholm/ION-CHANNELS---student-project-2020/blob/main/
 All the test stimuli will be change balance, which means a small current will be applied after the test stimuli in order to reduce the effect of acidification. 
 
 ## Estimation method
-The perception threshold estimation is estimated of the preception threshold will be estimated by the UP/DOWN method.  The interstimulus interval will be randomly distributed between 2 seconds and 3 seconds. 
+A rough estimation of the preception threshold will be estimated by the UP/DOWN method. This estimation of the threshold will define the intensity interval of the stimulation which is need for the Psi method to estimate the threshold. The interstimulus interval will be randomly distributed between 2 seconds and 3 seconds. The preception threshold will be estimated by the Psi method.
 
 ## Electrode
 1) Patch electrode (designed for preferential activation of large fibers (non-pain fibers)
