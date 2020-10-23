@@ -21,17 +21,24 @@ The experiment consists of one experimental session, lasting approximately 1.5 h
 
 ## Procedure 
 ### set up:
-An electrode will be placed on the arm. 
+Two of the electrodes will be placed on each of the subject's arm. 
 
 ### Tests: 
 Protocol 1
-The prepulse intensity is lower than the perception threshold (80%)
+The prepulse intensity is lower than the perception threshold (90%)
+Two tests for each of the electrodes. 
+
+
 Protocol 2
-The prepulse intensity is lower than the perception threshold (80x%)
+The prepulse intensity is lower than the perception threshold (90x%)
+Two tests for each of the electrodes 
+
 Protocol 3
-The prepulse intensity is higer than the perception threshold (120x%)
+The prepulse intensity is higher than the perception threshold (150x%)
+Two tests for each of the electrodes 
+
 Protocol 4
-The prepulse intensity is higher than the perception threshold (120x%)
+The prepulse intensity is higher than the perception threshold (150x%)
 
 
  
