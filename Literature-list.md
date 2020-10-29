@@ -12,17 +12,17 @@ Peripheral nerves
 
 Small and large fibers
 
-Cell membrane Excitability
+Cell membrane excitability
  
 Action potential 
 
 Voltage-gated ion channels
  
-Subtypes of sodium channels
+Subtypes of sodium channels (Nav1-6-Nav1.9)
  
 Perception threshold tracking experiments 
 
-Oxaliplatin
+Oxaliplatin-induced neuropathy
  
 Bursting activity
 
