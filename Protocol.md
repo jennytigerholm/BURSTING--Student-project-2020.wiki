@@ -31,15 +31,14 @@ Two tests will be performed for each of the electrodes.
 
 Protocol 2
 The prepulse intensity is lower than the perception threshold (90%).
-Two tests for each of the electrodes. 
+Two tests will be performed for each of the electrodes. 
 
 Protocol 3
 The prepulse intensity is higher than the perception threshold (130%).
-Two tests for each of the electrodes. 
+Two tests will be performed for each of the electrodes. 
 
 Protocol 4
 The prepulse intensity is higher than the perception threshold (130%).
-Two tests for each of the electrodes. 
-
+Two tests will be performed for each of the electrodes. 
 
  
