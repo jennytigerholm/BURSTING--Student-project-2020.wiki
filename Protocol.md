@@ -13,8 +13,8 @@ All the test stimuli will be charge-balanced, which means a small current will b
 A rough estimation of the preception threshold will be estimated by the UP/DOWN method. This estimation of the threshold will define the intensity interval of the stimulation, which is need for the Psi method to estimate the perception threshold. The interstimulus interval will be randomly distributed between 2 seconds and 3 seconds. The preception threshold will be estimated by the Psi method.
 
 ## Electrode
-1) Patch electrode (designed for preferential activation of large fibers (non-pain fibers)
-2) Pin electrode (designed for preferential activation of small fibers (pain fibers)
+1) Patch electrode (designed for preferential activation of large fibers (non-pain fibers))
+2) Pin electrode (designed for preferential activation of small fibers (pain fibers))
 
 ## Durations 
 The experiment consists of one experimental session, lasting approximately 1.5 hours.
