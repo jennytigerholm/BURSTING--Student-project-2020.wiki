@@ -10,7 +10,7 @@
 
 Peripheral nerves
 
-Nociceptors
+Small and large fibers
 
 Cell membrane Excitability
  
