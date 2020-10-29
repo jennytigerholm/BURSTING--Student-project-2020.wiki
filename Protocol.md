@@ -7,7 +7,7 @@ The differences between the protocols are the shape and height of the prepulse. 
 
 https://github.com/jennytigerholm/BURSTING--Student-project-2020/blob/main/RC_student_prot.pdf
 
-All the test stimuli will be change balance, which means a small current will be applied after the test stimuli to reduce acidification. 
+All the test stimuli will be charge-balanced, which means a small current will be applied after the test stimuli to reduce acidification. 
 
 ## Estimation method
 A rough estimation of the preception threshold will be estimated by the UP/DOWN method. This estimation of the threshold will define the intensity interval of the stimulation, which is need for the Psi method to estimate the perception threshold. The interstimulus interval will be randomly distributed between 2 seconds and 3 seconds. The preception threshold will be estimated by the Psi method.
