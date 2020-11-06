@@ -6,19 +6,15 @@
 
  #### 3) Cold aggravates abnormal excitability of motor axons in oxaliplatin-treated patients. Bennedsgaard K, Ventzel L, Grafe P, Tigerholm J, Themistocleous AC, Bennett DL, Tankisi H, Finnerup NB, Muscle Nerve. 2020, 61:796-800
 
+ #### 4) Anticancer drug oxaliplatin induces acute cooling-aggravated neuropathy via sodium channel subtype Na(V)1.6-resurgent and persistent current, Ruth Sittl, Angelika Lampert, Tobias Huth, E Theresa Schuy, Andrea S Link, Johannes Fleckenstein, Christian Alzheimer, Peter Grafe, Richard W Carr, Proc Natl Acad Sci U S A, 2012, 109:6704-9. 
+ 
+#### 5) Bayesian adaptive estimation of psychometric slope and threshold. Kontsevich LL, Tyler CW., Vision Res. 1999, 39:2729-37.
+
  ## Concepts to understand 
 
-Peripheral nerves
+Subtypes of Voltage-gated ion channels (Nav1-6-Nav1.9)
 
-Small and large fibers
-
-Cell membrane excitability
- 
-Action potential 
-
-Voltage-gated ion channels
- 
-Subtypes of sodium channels (Nav1-6-Nav1.9)
+resurgent current 
  
 Perception threshold tracking experiments 
 
